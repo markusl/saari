@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1131" width="1600" height="1131">
+  <rect width="1600" height="1131" fill="#ffffff"/>
+  <defs>
+  <pattern id="pat_insul" width="16" height="16" patternUnits="userSpaceOnUse">
+    <rect width="16" height="16" fill="#f7eed2"/>
+    <path d="M0,16 L8,0 L16,16 M0,8 Q8,2 16,8" fill="none" stroke="#b59448" stroke-width="0.9"/>
+  </pattern>
+  <pattern id="pat_wood" width="20" height="12" patternUnits="userSpaceOnUse">
+    <rect width="20" height="12" fill="#ebd2ab"/>
+    <path d="M0,4 Q10,1 20,4 M0,9 Q10,12 20,9" fill="none" stroke="#9e723d" stroke-width="0.8"/>
+  </pattern>
+  <pattern id="pat_stone" width="24" height="18" patternUnits="userSpaceOnUse">
+    <rect width="24" height="18" fill="#d5d8da"/>
+    <polygon points="2,3 11,2 13,8 3,9" fill="#bcc1c4" stroke="#6d7378" stroke-width="0.8"/>
+    <polygon points="14,9 22,8 23,16 12,16" fill="#c5cacd" stroke="#6d7378" stroke-width="0.8"/>
+  </pattern>
+  <pattern id="pat_rot" width="10" height="10" patternUnits="userSpaceOnUse">
+    <rect width="10" height="10" fill="#f7d6cf"/>
+    <path d="M0,10 L10,0 M-2,2 L2,-2 M8,12 L12,8" stroke="#c0392b" stroke-width="1.2"/>
+  </pattern>
+  <pattern id="pat_toja" width="10" height="10" patternUnits="userSpaceOnUse">
+    <rect width="10" height="10" fill="#e6e3d8"/>
+    <circle cx="3" cy="3" r="0.9" fill="#7f7b6e"/><circle cx="8" cy="7" r="0.9" fill="#7f7b6e"/>
+  </pattern>
+  <pattern id="pat_brick" width="14" height="10" patternUnits="userSpaceOnUse">
+    <rect width="14" height="10" fill="#efe4dc"/>
+    <path d="M0,5 H14 M7,0 V5 M0,5 V10" stroke="#9c6b56" stroke-width="0.8"/>
+  </pattern>
+</defs>
+  <rect x="18.0" y="18.0" width="1564.0" height="1095.0" fill="none" stroke="#1c252c" stroke-width="2.0"/>
+  <rect x="1030.0" y="26.0" width="542.0" height="32.0" fill="#fff3cd" stroke="#d39e00" stroke-width="1.2" rx="4"/>
+  <text x="1301.0" y="47.0" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="bold" fill="#7a4f01" text-anchor="middle">LUONNOS – EI RAKENNUSLUPAKÄYTTÖÖN ILMAN TARKEMITTAUSTA</text>
+  <rect x="955.0" y="983.0" width="627.0" height="130.0" fill="#f9fafb" stroke="#1c252c" stroke-width="1.6"/>
+  <line x1="955.0" y1="1017.0" x2="1582.0" y2="1017.0" stroke="#1c252c" stroke-width="1.0"/>
+  <line x1="955.0" y1="1059.0" x2="1582.0" y2="1059.0" stroke="#1c252c" stroke-width="1.0"/>
+  <line x1="1430.0" y1="1017.0" x2="1430.0" y2="1113.0" stroke="#1c252c" stroke-width="1.0"/>
+  <text x="967.0" y="1005.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1c252c" text-anchor="start">KIINTEISTÖ SOLUDD 753-409-6-17, SIMSALÖ, SIPOO – VANHATALO (1888)</text>
+  <text x="967.0" y="1036.0" font-family="Arial, Helvetica, sans-serif" font-size="11.8" font-weight="bold" fill="#1c252c" text-anchor="start">RUNKO-, ALAPOHJA- JA KATTORAKENNEKAAVIO</text>
+  <text x="967.0" y="1052.0" font-family="Arial, Helvetica, sans-serif" font-size="9.2" font-weight="normal" fill="#49545c" text-anchor="start">Kantavat hirsiseinät, följarit, alapohjan niskajako sekä Ø135 kattotuolit, sivuvuoliaiset ja jiirit</text>
+  <text x="1440.0" y="1036.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1c252c" text-anchor="start">Mittakaava: 1:100 (kaavio)</text>
+  <text x="1440.0" y="1052.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#49545c" text-anchor="start">Pvm: 20.12.2026</text>
+  <text x="967.0" y="1079.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#49545c" text-anchor="start">Lähteet: Omistajan mittaus, Kuntoselvitys (dok. 14) &amp; valokuvakalibrointi 2019–2026</text>
+  <text x="967.0" y="1097.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8b261d" text-anchor="start">Hakasuluissa [x] esitetyt mitat ovat valokuvista johdettuja – tarkistettava kohteessa.</text>
+  <text x="1506.0" y="1095.0" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="bold" fill="#1c252c" text-anchor="middle">RAK03</text>
+  <text x="36.0" y="48.0" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="bold" fill="#1c252c" text-anchor="start">KANTAVA HIRSIRUNKO JA ALAPOHJA (VASEN) SEKÄ VESIKATON KATTOTUOLI- JA JIIRIKAAVIO (OIKEA)</text>
+  <rect x="40.0" y="74.0" width="52.0" height="22.0" fill="#1c252c" stroke="#1c252c" stroke-width="1.2" rx="3"/>
+  <text x="66.0" y="89.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#ffffff" text-anchor="middle">A</text>
+  <text x="102.0" y="90.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1c252c" text-anchor="start">Hirsirunko, salvokset, följarit ja alapohjan niskat (1:100)</text>
+  <rect x="64.2" y="349.4" width="100.8" height="201.6" fill="#f8fafb" stroke="#495057" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <text x="114.6" y="450.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#49545c" text-anchor="middle">Lasikuisti
+rankarunko</text>
+  <rect x="657.8" y="360.6" width="120.4" height="159.6" fill="#f8fafb" stroke="#495057" stroke-width="1.5"/>
+  <line x1="657.8" y1="412.7" x2="778.2" y2="412.7" stroke="#495057" stroke-width="1.2"/>
+  <text x="718.3" y="391.4" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1c252c" text-anchor="middle">Porras</text>
+  <text x="718.3" y="472.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#1c252c" text-anchor="middle">Eteinen
+(2-krs runko)</text>
+  <line x1="177.0" y1="178.6" x2="645.8" y2="178.6" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="212.2" x2="645.8" y2="212.2" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="245.8" x2="645.8" y2="245.8" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="279.4" x2="645.8" y2="279.4" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="313.0" x2="645.8" y2="313.0" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="346.6" x2="645.8" y2="346.6" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="380.2" x2="645.8" y2="380.2" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="413.8" x2="645.8" y2="413.8" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="447.4" x2="375.0" y2="447.4" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="450.6" y1="447.4" x2="645.8" y2="447.4" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="481.0" x2="375.0" y2="481.0" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="450.6" y1="481.0" x2="645.8" y2="481.0" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="514.6" x2="375.0" y2="514.6" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="450.6" y1="514.6" x2="645.8" y2="514.6" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="548.2" x2="645.8" y2="548.2" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="581.8" x2="645.8" y2="581.8" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="615.4" x2="645.8" y2="615.4" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="649.0" x2="645.8" y2="649.0" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="682.6" x2="645.8" y2="682.6" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <line x1="177.0" y1="716.2" x2="645.8" y2="716.2" stroke="#b07d45" stroke-width="1.4" stroke-dasharray="7,3"/>
+  <rect x="165.0" y="145.0" width="492.8" height="613.2" fill="none" stroke="#5c4024" stroke-width="6.0"/>
+  <line x1="438.3" y1="145.0" x2="438.3" y2="449.1" stroke="#5c4024" stroke-width="5.5"/>
+  <line x1="165.0" y1="454.7" x2="377.8" y2="454.7" stroke="#5c4024" stroke-width="5.5"/>
+  <line x1="372.2" y1="525.8" x2="372.2" y2="758.2" stroke="#5c4024" stroke-width="5.5"/>
+  <line x1="438.3" y1="394.2" x2="657.8" y2="394.2" stroke="#5c4024" stroke-width="4.5"/>
+  <line x1="447.8" y1="465.9" x2="657.8" y2="465.9" stroke="#5c4024" stroke-width="4.5"/>
+  <rect x="377.8" y="449.1" width="70.0" height="76.7" fill="url(#pat_brick)" stroke="#1c252c" stroke-width="1.8"/>
+  <text x="412.5" y="487.7" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#1c252c" text-anchor="middle">UUNI +
+HORMI</text>
+  <circle cx="438.3" cy="140.0" r="7.0" fill="#ffe08a" stroke="#b36b00" stroke-width="1.6"/>
+  <text x="450.3" y="144.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5200" text-anchor="start">Följari P</text>
+  <circle cx="372.2" cy="763.2" r="7.0" fill="#ffe08a" stroke="#b36b00" stroke-width="1.6"/>
+  <text x="384.2" y="767.2" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5200" text-anchor="start">Följari E</text>
+  <circle cx="662.8" cy="696.6" r="7.0" fill="#ffe08a" stroke="#b36b00" stroke-width="1.6"/>
+  <text x="674.8" y="700.6" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="bold" fill="#8a5200" text-anchor="start">Följari I</text>
+  <line x1="165.0" y1="145.0" x2="165.0" y2="115.0" stroke="#1f4e78" stroke-width="0.7"/>
+  <line x1="657.8" y1="145.0" x2="657.8" y2="115.0" stroke="#1f4e78" stroke-width="0.7"/>
+  <line x1="161.0" y1="119.0" x2="661.8" y2="119.0" stroke="#1f4e78" stroke-width="1.0"/>
+  <line x1="161.0" y1="123.0" x2="169.0" y2="115.0" stroke="#1f4e78" stroke-width="1.3"/>
+  <line x1="653.8" y1="123.0" x2="661.8" y2="115.0" stroke="#1f4e78" stroke-width="1.3"/>
+  <text x="411.4" y="114.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1f4e78" text-anchor="middle">8 800 (hirsirungon ulkomitta)</text>
+  <line x1="165.0" y1="145.0" x2="36.2" y2="145.0" stroke="#1f4e78" stroke-width="0.7"/>
+  <line x1="165.0" y1="758.2" x2="36.2" y2="758.2" stroke="#1f4e78" stroke-width="0.7"/>
+  <line x1="40.2" y1="141.0" x2="40.2" y2="762.2" stroke="#1f4e78" stroke-width="1.0"/>
+  <line x1="36.2" y1="149.0" x2="44.2" y2="141.0" stroke="#1f4e78" stroke-width="1.3"/>
+  <line x1="36.2" y1="762.2" x2="44.2" y2="754.2" stroke="#1f4e78" stroke-width="1.3"/>
+  <text x="33.2" y="451.6" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1f4e78" text-anchor="middle" transform="rotate(-90.0 33.2 451.6)">10 950</text>
+  <text x="288.2" y="285.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#6e471b" text-anchor="middle">Lattianiskat
+~100×225 k600
+(itä–länsi)</text>
+  <text x="271.4" y="621.0" font-family="Arial, Helvetica, sans-serif" font-size="9.5" font-weight="normal" fill="#49545c" text-anchor="middle">Ryömintätilan kivipilarit
+väliseinien ja uunin alla</text>
+  <rect x="45.0" y="815.0" width="725.0" height="130.0" fill="#f8f9fa" stroke="#ced4da" stroke-width="1.0" rx="5"/>
+  <text x="60.0" y="838.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#1c252c" text-anchor="start">RUNKOJÄRJESTELMÄN YHTEENVETO:</text>
+  <text x="60.0" y="858.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#1c252c" text-anchor="start">• Ulkoseinät: 16 hirsikertaa käsin veistettyä pelkkahirttä (~150×181 mm), nurkkasalvokset vuoroladonnalla + puuvaarnatapit.</text>
+  <text x="60.0" y="876.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#1c252c" text-anchor="start">• Väliseinät: Täyskorkeat hirsiväliseinät (~200 mm) sidottu ulkoseiniin läpisalvoksilla -&gt; ulkopuolen koteloidut följarit jäykistävät seinän.</text>
+  <text x="60.0" y="894.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="normal" fill="#1c252c" text-anchor="start">• Alapohja: E–W-suuntaiset lattianiskat (~100×225 k600) tukeutuvat ulkosokkeleihin, väliseinien aluskiviin ja uunin kiviperustukseen.</text>
+  <text x="60.0" y="912.0" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="bold" fill="#8b261d" text-anchor="start">• Vauriot: Alahirret H1–H2 ja ikkunoiden alushirret H3–H6 laajasti lahonneet kapillaarikosteuden ja 0 mm ulkoverhouksen takia.</text>
+  <rect x="835.0" y="74.0" width="52.0" height="22.0" fill="#1c252c" stroke="#1c252c" stroke-width="1.2" rx="3"/>
+  <text x="861.0" y="89.0" font-family="Arial, Helvetica, sans-serif" font-size="11.5" font-weight="bold" fill="#ffffff" text-anchor="middle">B</text>
+  <text x="897.0" y="90.0" font-family="Arial, Helvetica, sans-serif" font-size="13.5" font-weight="bold" fill="#1c252c" text-anchor="start">Kattotuolijako Ø135 k950, sivuvuoliaiset ja itätornin jiirit (1:100)</text>
+  <rect x="900.0" y="165.0" width="492.8" height="613.2" fill="none" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <rect x="1392.8" y="380.6" width="120.4" height="159.6" fill="none" stroke="#adb5bd" stroke-width="1.2" stroke-dasharray="4,4"/>
+  <polygon points="874.8,142.6 1418.0,142.6 1418.0,361.0 1532.8,361.0 1532.8,559.8 1418.0,559.8 1418.0,800.6 874.8,800.6" fill="#f3f7f4" stroke="#2c6e49" stroke-width="2.0"/>
+  <polygon points="900.0,358.2 790.8,358.2 790.8,582.2 900.0,582.2" fill="#eef4f0" stroke="#2c6e49" stroke-width="1.6"/>
+  <line x1="900.0" y1="358.2" x2="790.8" y2="436.6" stroke="#2c6e49" stroke-width="1.4"/>
+  <line x1="900.0" y1="582.2" x2="790.8" y2="503.8" stroke="#2c6e49" stroke-width="1.4"/>
+  <line x1="1146.4" y1="142.6" x2="1146.4" y2="800.6" stroke="#1c252c" stroke-width="2.4" stroke-dasharray="10,4"/>
+  <line x1="1020.4" y1="170.6" x2="1020.4" y2="772.6" stroke="#8a5200" stroke-width="3.0"/>
+  <rect x="1016.4" y="278.6" width="8.0" height="8.0" fill="#ffe08a" stroke="#5c4024" stroke-width="1.2"/>
+  <rect x="1016.4" y="435.4" width="8.0" height="8.0" fill="#ffe08a" stroke="#5c4024" stroke-width="1.2"/>
+  <rect x="1016.4" y="620.2" width="8.0" height="8.0" fill="#ffe08a" stroke="#5c4024" stroke-width="1.2"/>
+  <line x1="1272.4" y1="170.6" x2="1272.4" y2="772.6" stroke="#8a5200" stroke-width="3.0"/>
+  <rect x="1268.4" y="278.6" width="8.0" height="8.0" fill="#ffe08a" stroke="#5c4024" stroke-width="1.2"/>
+  <rect x="1268.4" y="435.4" width="8.0" height="8.0" fill="#ffe08a" stroke="#5c4024" stroke-width="1.2"/>
+  <rect x="1268.4" y="620.2" width="8.0" height="8.0" fill="#ffe08a" stroke="#5c4024" stroke-width="1.2"/>
+  <line x1="874.8" y1="151.0" x2="1418.0" y2="151.0" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="204.2" x2="1418.0" y2="204.2" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="257.4" x2="1418.0" y2="257.4" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="310.6" x2="1418.0" y2="310.6" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="363.8" x2="1287.5" y2="363.8" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="417.0" x2="1234.3" y2="417.0" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="470.2" x2="1200.7" y2="470.2" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="523.4" x2="1253.9" y2="523.4" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="576.6" x2="1418.0" y2="576.6" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="629.8" x2="1418.0" y2="629.8" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="683.0" x2="1418.0" y2="683.0" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="736.2" x2="1418.0" y2="736.2" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="874.8" y1="789.4" x2="1418.0" y2="789.4" stroke="#7f5529" stroke-width="2.2"/>
+  <line x1="1190.9" y1="460.4" x2="1532.8" y2="460.4" stroke="#1c252c" stroke-width="2.2" stroke-dasharray="8,3"/>
+  <line x1="1190.9" y1="460.4" x2="1290.3" y2="361.0" stroke="#c0392b" stroke-width="2.8"/>
+  <line x1="1190.9" y1="460.4" x2="1290.3" y2="559.8" stroke="#c0392b" stroke-width="2.8"/>
+  <line x1="1325.6" y1="361.0" x2="1325.6" y2="559.8" stroke="#7f5529" stroke-width="1.9"/>
+  <line x1="1378.8" y1="361.0" x2="1378.8" y2="559.8" stroke="#7f5529" stroke-width="1.9"/>
+  <line x1="1432.0" y1="361.0" x2="1432.0" y2="559.8" stroke="#7f5529" stroke-width="1.9"/>
+  <line x1="1485.2" y1="361.0" x2="1485.2" y2="559.8" stroke="#7f5529" stroke-width="1.9"/>
+  <line x1="1527.2" y1="361.0" x2="1527.2" y2="559.8" stroke="#7f5529" stroke-width="1.9"/>
+  <rect x="1126.8" y="475.8" width="44.8" height="39.2" fill="url(#pat_brick)" stroke="#1c252c" stroke-width="2.0"/>
+  <line x1="874.8" y1="142.6" x2="874.8" y2="118.6" stroke="#1f4e78" stroke-width="0.7"/>
+  <line x1="1418.0" y1="142.6" x2="1418.0" y2="118.6" stroke="#1f4e78" stroke-width="0.7"/>
+  <line x1="870.8" y1="122.6" x2="1422.0" y2="122.6" stroke="#1f4e78" stroke-width="1.0"/>
+  <line x1="870.8" y1="126.6" x2="878.8" y2="118.6" stroke="#1f4e78" stroke-width="1.3"/>
+  <line x1="1414.0" y1="126.6" x2="1422.0" y2="118.6" stroke="#1f4e78" stroke-width="1.3"/>
+  <text x="1146.4" y="117.6" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#1f4e78" text-anchor="middle">[9 700] vesikaton leveys (räystäs 450)</text>
+  <circle cx="1240.5" cy="410.3" r="2.8" fill="#a6281c" stroke="#a6281c" stroke-width="1.2"/>
+  <polyline points="1240.5,410.3 1289.0,225.0 1295.0,225.0" fill="none" stroke="#a6281c" stroke-width="1.0"/>
+  <text x="1299.0" y="228.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#a6281c" text-anchor="start">Itätornin poikkipäädyn jiirivasat (2 kpl)</text>
+  <text x="1299.0" y="241.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#a6281c" text-anchor="start">Harja +5.40 liittyy päälappeeseen x=[5,19 m]</text>
+  <circle cx="1272.4" cy="624.2" r="2.8" fill="#25333d" stroke="#25333d" stroke-width="1.2"/>
+  <polyline points="1272.4,624.2 1289.0,620.0 1295.0,620.0" fill="none" stroke="#25333d" stroke-width="1.0"/>
+  <text x="1299.0" y="623.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#25333d" text-anchor="start">Pitkittäiset sivuvuoliaiset 125×150</text>
+  <text x="1299.0" y="636.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#25333d" text-anchor="start">+ tukipatsaat (vanhatalo_ullakko.jpg)</text>
+  <circle cx="1020.4" cy="736.2" r="2.8" fill="#25333d" stroke="#25333d" stroke-width="1.2"/>
+  <polyline points="1020.4,736.2 1049.0,845.0 1055.0,845.0" fill="none" stroke="#25333d" stroke-width="1.0"/>
+  <text x="1059.0" y="848.0" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="bold" fill="#25333d" text-anchor="start">Pyöröhirsi-/pelkkakattotuolit Ø135 k950,</text>
+  <text x="1059.0" y="861.5" font-family="Arial, Helvetica, sans-serif" font-size="10.5" font-weight="normal" fill="#25333d" text-anchor="start">kitapuut +5.45, kaltevuus [29°], harja +5.84</text>
+</svg>

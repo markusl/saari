@@ -1,0 +1,98 @@
+{
+  "_description": "Vanhatalo (1888) parametric 3D & structural model specification. Coordinates in metres: x = East from NW outer wall face, y = South from NW outer wall face, z = Up from surrounding ground level.",
+  "_updated": "2026-12-19",
+  "main_body": {
+    "ew_m": 8.80,
+    "ns_m": 10.95,
+    "wall_outer_m": 0.28,
+    "wall_log_thickness_m": 0.15,
+    "wall_cladding_m": 0.023,
+    "wall_vent_gap_m": 0.00,
+    "wall_inner_furring_m": 0.022,
+    "wall_toja_board_m": 0.025,
+    "log_courses": 16,
+    "log_course_height_m": 0.18125,
+    "partition_log_m": 0.20
+  },
+  "levels_z_m": {
+    "ground": 0.00,
+    "plinth_top": 0.50,
+    "crawlspace_bottom": 0.05,
+    "floor_subboarding": 0.39,
+    "floor_top": 0.72,
+    "ceiling_underside_photo_calibrated": 3.17,
+    "ceiling_underside_owner_stated": 2.72,
+    "room_clear_height_photo_calibrated": 2.45,
+    "room_clear_height_owner_stated": 2.00,
+    "log_wall_top": 3.40,
+    "attic_sawdust_top": 3.50,
+    "collar_tie_underside": 5.45,
+    "main_ridge": 5.84,
+    "chimney_top": 6.55
+  },
+  "roof": {
+    "pitch_deg": 29.0,
+    "eave_overhang_ew_m": 0.45,
+    "gable_overhang_ns_m": 0.40,
+    "rafter_diameter_m": 0.135,
+    "rafter_spacing_m": 0.95,
+    "seam_spacing_m": 0.54
+  },
+  "rooms_plan": {
+    "north_partition_x": [4.78, 4.98],
+    "south_partition_x": [3.60, 3.80],
+    "west_cross_wall_y": [5.43, 5.63],
+    "east_mh_south_wall_y": [4.38, 4.53],
+    "east_keittio_north_wall_y": [5.63, 5.83],
+    "chimney_mass": { "x": [3.80, 5.05], "y": [5.43, 6.80] },
+    "kamina_olohuone": { "x": [3.12, 3.55], "y": [5.68, 6.12] }
+  },
+  "lasikuisti_west": {
+    "x": [-1.80, 0.00],
+    "y": [3.65, 7.25],
+    "base_top_z": 0.45,
+    "sill_z": 1.35,
+    "window_top_z": 2.48,
+    "eave_z": 2.62,
+    "wall_junction_z": 3.22,
+    "door_o1_y": [3.78, 4.68]
+  },
+  "entrance_tower_east": {
+    "x": [8.80, 10.95],
+    "y": [3.85, 6.70],
+    "north_wall_segment_m": 3.85,
+    "south_wall_segment_m": 4.25,
+    "plinth_top_z": 0.50,
+    "upper_floor_z": 3.05,
+    "eave_z": 4.50,
+    "ridge_z": 5.40,
+    "overhang_m": 0.35,
+    "hallway_partition_y": 4.78,
+    "door_o2_y": [4.83, 5.73]
+  },
+  "windows": [
+    { "id": "I1", "wall": "north", "pos": [1.75, 2.85], "sill_z": 1.35, "top_z": 2.75, "room": "Kamari" },
+    { "id": "I2", "wall": "north", "pos": [6.20, 7.30], "sill_z": 1.35, "top_z": 2.75, "room": "Makuuhuone" },
+    { "id": "I3", "wall": "east",  "pos": [1.80, 2.90], "sill_z": 1.35, "top_z": 2.75, "room": "Makuuhuone" },
+    { "id": "I4", "wall": "east",  "pos": [7.35, 8.45], "sill_z": 1.35, "top_z": 2.75, "room": "Keittiö" },
+    { "id": "I5", "wall": "south", "pos": [5.45, 6.55], "sill_z": 1.35, "top_z": 2.75, "room": "Keittiö" },
+    { "id": "I6", "wall": "south", "pos": [1.45, 2.55], "sill_z": 1.35, "top_z": 2.75, "room": "Olohuone" },
+    { "id": "I7", "wall": "west",  "pos": [8.25, 9.35], "sill_z": 1.35, "top_z": 2.75, "room": "Olohuone (vahvistettu kuvista)" },
+    { "id": "I8", "wall": "west",  "pos": [1.40, 2.50], "sill_z": 1.35, "top_z": 2.75, "room": "Kamari" },
+    { "id": "I9", "wall": "north_gable", "pos": [3.90, 4.90], "sill_z": 3.88, "top_z": 4.76, "room": "Ullakko (epävarma)" },
+    { "id": "I10", "wall": "south_gable", "pos": [3.90, 4.90], "sill_z": 3.88, "top_z": 4.76, "room": "Ullakko" },
+    { "id": "I11", "wall": "tower_east_upper", "pos": [4.80, 5.75], "sill_z": 3.45, "top_z": 4.40, "room": "Kuistin yläkerta" },
+    { "id": "I12", "wall": "tower_north", "pos": [9.45, 10.30], "sill_z": 1.45, "top_z": 2.40, "room": "Kuistin portaikko" },
+    { "id": "I13", "wall": "tower_south", "pos": [9.45, 10.30], "sill_z": 1.45, "top_z": 2.40, "room": "Eteinen" }
+  ],
+  "doors": [
+    { "id": "O1", "type": "exterior", "desc": "Lasikuistin ulko-ovi", "w": 0.90, "h": 2.05 },
+    { "id": "O2", "type": "exterior", "desc": "Itätornin pääovi", "w": 0.90, "h": 2.10 },
+    { "id": "O3", "type": "interior", "desc": "Lasikuisti -> Kamari", "y": [4.00, 4.90], "x": 0.00, "h": 2.00 },
+    { "id": "O4", "type": "interior", "desc": "Eteinen -> Keittiö", "y": [5.83, 6.68], "x": 8.80, "h": 2.00 },
+    { "id": "O5", "type": "interior", "desc": "Kamari -> Makuuhuone", "y": [1.80, 2.65], "x": 4.78, "h": 2.00 },
+    { "id": "O6", "type": "interior", "desc": "Kamari -> Olohuone", "x": [2.25, 3.10], "y": 5.43, "h": 2.00 },
+    { "id": "O7", "type": "interior", "desc": "Makuuhuone -> Välikkö -> Keittiö", "x": [5.85, 6.70], "y": 4.38, "h": 2.00 },
+    { "id": "O8", "type": "interior", "desc": "Olohuone -> Keittiö", "y": [7.00, 7.85], "x": 3.60, "h": 2.00 }
+  ]
+}
